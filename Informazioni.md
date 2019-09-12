@@ -20,16 +20,16 @@ ci si muove con le freccette direzionali, e si seleziona con invio
 
 applicazione creata da Thing ting (c++)
 
-texture fatte da nintendo TM
+texture fatte da nintendo:tm:
 
 texture tratte dai seguenti giochi:
 - Super Mario Bros.
 - Super Mario World
 - Super Mario Land
 
-ambienti fatti da ninendo TM
+ambienti fatti da ninendo:tm:
 
-soundtrack fatte da nintendo TM e incompetech.com
+soundtrack fatte da nintendo:tm: e incompetech.com
 
 musiche tratte dai seguenti giochi:
 - Super Mario World
