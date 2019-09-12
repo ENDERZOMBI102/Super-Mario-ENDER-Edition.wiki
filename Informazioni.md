@@ -11,23 +11,14 @@ Ecco come usare il menù principale! (in-gioco)
 
 ci si muove con le freccette direzionali, e si seleziona con invio
 
-play:
-
-fa iniziare DALL'INIZIO il gioco
-
-resume:
-
-fa iniziare il gioco da dove lo si aveva chiuso
-
-options:
-
-mostra le opzioni del gioco
-
-quit:
-
-esce e torna a Mario Builder.exe
-
-
+play | fa iniziare DALL'INIZIO il gioco
+----------------------------------------
+resume | fa iniziare il gioco da dove lo si aveva chiuso
+-
+options | mostra le opzioni del gioco
+-
+quit | esce e torna a Mario Builder.exe
+-
 
 applicazione creata da Thing ting (c++)
 
