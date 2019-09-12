@@ -1,13 +1,13 @@
 * [[Home]]
 * English
-    * [[HOme]]
-    * [[INfo]]
-    * [[FAQ]]
-    * [[ChangeLog]]
+    * [Home](https://github.com/ENDERZOMBI102/Super-Mario-ENDER-Edition/wiki/Home-e)
+    * [[Informations]]
+    * [FAQ](https://github.com/ENDERZOMBI102/Super-Mario-ENDER-Edition/wiki/FAQ-e)
+    * [Changelog](https://github.com/ENDERZOMBI102/Super-Mario-ENDER-Edition/wiki/Changelog-e)
     * [[License]]
 * Italian
-    * [[Home]]
-    * [[Info]]
-    * [[FAQ]]
-    * [[Chagelog]]
+    * [Home](https://github.com/ENDERZOMBI102/Super-Mario-ENDER-Edition/wiki/Home-i)
+    * [[Informazioni]]
+    * [FAQ](https://github.com/ENDERZOMBI102/Super-Mario-ENDER-Edition/wiki/FAQ-i)
+    * [Chagelog](https://github.com/ENDERZOMBI102/Super-Mario-ENDER-Edition/wiki/Changelog-i)
     * [[Licensa]]
